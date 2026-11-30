@@ -1,4 +1,4 @@
-# Hi, I'm macmini
+# Hi, I'm Sadiq
 
 ## GitHub stats
 
